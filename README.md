@@ -13,10 +13,6 @@
 </p>
 
 <p align="center">
-  <img src="profile/cards/tech-stack.svg" width="100%" alt="Tech Stack" />
-</p>
-
-<p align="center">
   <img src="profile/cards/github-stats.svg" width="49%" alt="GitHub Stats" />
   <img src="profile/cards/languages.svg" width="49%" alt="Most Used Languages" />
 </p>
@@ -37,20 +33,16 @@
   <img src="profile/cards/trophies.svg" width="100%" alt="Trophy Cabinet" />
 </p>
 
-<p align="center">
-  <img src="profile/cards/achievements.svg" width="100%" alt="GitHub Achievements" />
-</p>
-
 ## Pinned Projects
 
 <p align="center">
-  <a href="https://github.com/Lekshan-Rajapaksha/Adept-test-app"><img src="profile/cards/project-1.svg" width="49%" alt="adept" /></a>
-  <a href="https://github.com/Lekshan-Rajapaksha/Money--Flow-Pro"><img src="profile/cards/project-2.svg" width="49%" alt="money flow" /></a>
+  <a href="https://github.com/Lekshan-Rajapaksha/Adept-test-app"><img src="profile/cards/project-1.svg" width="49%" alt="Adept" /></a>
+  <a href="https://github.com/Lekshan-Rajapaksha/drew"><img src="profile/cards/project-2.svg" width="49%" alt="Drew" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lekshan-Rajapaksha/drew"><img src="profile/cards/project-3.svg" width="49%" alt="drew" /></a>
-  <a href="https://github.com/Lekshan-Rajapaksha/ai_new"><img src="profile/cards/project-4.svg" width="49%" alt="university ai" /></a>
+  <a href="https://github.com/Lekshan-Rajapaksha/Money--Flow-Pro"><img src="profile/cards/project-3.svg" width="49%" alt="Money Flow Pro" /></a>
+  <a href="https://github.com/Lekshan-Rajapaksha/ai_new"><img src="profile/cards/project-4.svg" width="49%" alt="ai_new" /></a>
 </p>
 
 <p align="center">

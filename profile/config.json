@@ -33,7 +33,7 @@
   "platforms": [],
   "projects": [
     {
-      "name": "adept",
+      "name": "Adept",
       "description": "Adept application and prototype workspace.",
       "language": "TypeScript",
       "tech": [
@@ -44,18 +44,7 @@
       "url": "https://github.com/Lekshan-Rajapaksha/Adept-test-app"
     },
     {
-      "name": "money flow",
-      "description": "An offline-first Flutter money tracker for Android and iOS to manage expenses and budgets.",
-      "language": "Dart",
-      "tech": [
-        "kotlin",
-        "swift",
-        "sqlite"
-      ],
-      "url": "https://github.com/Lekshan-Rajapaksha/Money--Flow-Pro"
-    },
-    {
-      "name": "drew",
+      "name": "Drew",
       "description": "A workspace browser for macOS and Windows to organize projects and separate accounts.",
       "language": "TypeScript",
       "tech": [
@@ -68,7 +57,18 @@
       "url": "https://github.com/Lekshan-Rajapaksha/drew"
     },
     {
-      "name": "university ai",
+      "name": "Money Flow Pro",
+      "description": "An offline-first Flutter money tracker for Android and iOS to manage expenses and budgets.",
+      "language": "Dart",
+      "tech": [
+        "kotlin",
+        "swift",
+        "sqlite"
+      ],
+      "url": "https://github.com/Lekshan-Rajapaksha/Money--Flow-Pro"
+    },
+    {
+      "name": "ai_new",
       "description": "A RAG-based AI document assistant with Python ingestion, vector search, and a web interface.",
       "language": "Python",
       "tech": [

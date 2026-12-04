@@ -1354,9 +1354,8 @@ def readme(config, cards):
         row(image("header", 100)),
         row(badge),
         row(image("about", 100)),
-        row(image("tech-stack", 100)),
         row(image("github-stats", 49), image("languages", 49)),
-        *(row(image(name, 100)) for name in ("streak", "contribution-tetris", "contribution-activity", "trophies", "achievements")),
+        *(row(image(name, 100)) for name in ("streak", "contribution-tetris", "contribution-activity", "trophies")),
     ])
     sections.append("## Pinned Projects")
     for index in range(0, 4, 2):
@@ -1402,11 +1401,10 @@ def main():
         else:
             print("Using sample statistics because GITHUB_TOKEN is unset.", file=sys.stderr)
     avatar_image, avatar_label = avatar(data, username, sample)
-    earned, achievement_source = achievements(username, sample)
     cards = [
         header(config, data, avatar_image, avatar_label), about(config, avatar_image, avatar_label),
-        stack(config), stats(data), languages(data), streak_card(data), tetris(data), activity(data),
-        trophy_card(data), achievements_card(earned, achievement_source),
+        stats(data), languages(data), streak_card(data), tetris(data), activity(data),
+        trophy_card(data),
         *projects(config), *buttons(config), footer(),
     ]
     rendered = [(card.name, card.render()) for card in cards]
