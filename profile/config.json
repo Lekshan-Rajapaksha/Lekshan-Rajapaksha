@@ -1,0 +1,111 @@
+{
+  "sample": false,
+  "username": "Lekshan-Rajapaksha",
+  "name": "Lekshan Rajapaksha",
+  "roles": [
+    "Software engineer",
+    "Full-stack developer",
+    "AI developer",
+    "Automation engineer"
+  ],
+  "location": "Colombo, Sri Lanka",
+  "college": "University Of Moratuwa · 2024–2028",
+  "learning": "AI systems and Automation",
+  "status": "Available",
+  "chat": [
+    [
+      "What do you build?",
+      "Web apps, APIs, and tools that make everyday work easier."
+    ],
+    [
+      "What’s in your toolkit?",
+      "TypeScript, Python, React, PostgreSQL, and Docker."
+    ],
+    [
+      "What are you learning?",
+      "Distributed systems, Go, and how to make services easier to run."
+    ],
+    [
+      "What do you do away from the keyboard?",
+      "Read, play chess, and collect ideas for my next side project."
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "LeetCode",
+      "icon": "leetcode",
+      "count": 218,
+      "goal": 300,
+      "url": "https://leetcode.com/"
+    },
+    {
+      "name": "CodeChef",
+      "icon": "codechef",
+      "count": 142,
+      "goal": 200,
+      "url": "https://www.codechef.com/"
+    },
+    {
+      "name": "GeeksforGeeks",
+      "icon": "geeksforgeeks",
+      "count": 94,
+      "goal": 150,
+      "url": "https://www.geeksforgeeks.org/"
+    },
+    {
+      "name": "HackerRank",
+      "icon": "hackerrank",
+      "count": 76,
+      "goal": 100,
+      "url": "https://www.hackerrank.com/"
+    }
+  ],
+  "projects": [
+    {
+      "name": "fieldnotes",
+      "description": "An offline-first notebook for collecting ideas and organizing research.",
+      "language": "TypeScript",
+      "tech": [
+        "react",
+        "sqlite",
+        "vite"
+      ],
+      "url": "https://github.com/topics/offline-first"
+    },
+    {
+      "name": "relay",
+      "description": "A job queue with retries, scheduled tasks, and a dashboard for workers.",
+      "language": "Go",
+      "tech": [
+        "go",
+        "redis",
+        "docker"
+      ],
+      "url": "https://github.com/topics/job-queue"
+    },
+    {
+      "name": "queryscope",
+      "description": "Explore PostgreSQL query plans and compare performance across revisions.",
+      "language": "Python",
+      "tech": [
+        "python",
+        "postgresql",
+        "fastapi"
+      ],
+      "url": "https://github.com/topics/query-optimization"
+    },
+    {
+      "name": "buildlog",
+      "description": "A small release notes generator that groups changes by pull request labels.",
+      "language": "JavaScript",
+      "tech": [
+        "javascript",
+        "githubactions",
+        "nodedotjs"
+      ],
+      "url": "https://github.com/topics/release-notes"
+    }
+  ],
+  "email": "hello@example.com",
+  "linkedin": "https://www.linkedin.com/"
+}

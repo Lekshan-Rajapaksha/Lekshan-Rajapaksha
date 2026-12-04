@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="111" viewBox="0 0 174 111" role="img" aria-labelledby="title desc">
+<title id="title">Email</title><desc id="desc">Open Email</desc>
+<style>@font-face{font-family:bold;src:url(data:font/woff;base64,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) format(&quot;woff&quot;);unicode-range:U+45,U+61,U+69,U+6C,U+6D}
+text{font-kerning:none;font-variant-ligatures:none}
+.still{display:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important}
+  .moving{display:none!important}
+  .still{display:inline!important}
+}
+
+          @keyframes link-glow{0%,100%{opacity:.65;transform:scaleX(.77)}50%{opacity:1;transform:scaleX(1.1)}}
+          .link-glow{transform-origin:87px 90px;animation:link-glow 3.5s ease-in-out infinite}
+        </style>
+<defs><path id="icon-gmail" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></defs>
+<rect x="0.5" y="0.5" width="173" height="110" rx="18" fill="#0F1012" stroke="#26292A"/>
+<use href="#icon-gmail" fill="#FF8A3D" transform="translate(73.00 17.00) scale(1.1667)"/>
+<text x="87" y="73" font-family="bold,sans-serif" font-size="16.00" fill="#F3EEE6" text-anchor="middle" xml:space="preserve">Email</text>
+<rect x="38" y="87" width="98" height="7" rx="3" fill="#FF8A3D" opacity=".18"/>
+<rect x="43" y="89" width="88" height="2" rx="1" fill="#FF8A3D" class="link-glow"/>
+</svg>
