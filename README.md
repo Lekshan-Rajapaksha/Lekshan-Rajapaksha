@@ -44,13 +44,13 @@
 ## Pinned Projects
 
 <p align="center">
-  <a href="https://github.com/Lekshan-Rajapaksha/Adept-test-app"><img src="profile/cards/project-1.svg" width="49%" alt="Adept" /></a>
-  <a href="https://github.com/Lekshan-Rajapaksha/drew"><img src="profile/cards/project-2.svg" width="49%" alt="Drew" /></a>
+  <a href="https://github.com/Lekshan-Rajapaksha/Adept-test-app"><img src="profile/cards/project-1.svg" width="49%" alt="adept" /></a>
+  <a href="https://github.com/Lekshan-Rajapaksha/Money--Flow-Pro"><img src="profile/cards/project-2.svg" width="49%" alt="money flow" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lekshan-Rajapaksha/Money--Flow-Pro"><img src="profile/cards/project-3.svg" width="49%" alt="Money Flow Pro" /></a>
-  <a href="https://github.com/Lekshan-Rajapaksha/ai_new"><img src="profile/cards/project-4.svg" width="49%" alt="ai_new" /></a>
+  <a href="https://github.com/Lekshan-Rajapaksha/drew"><img src="profile/cards/project-3.svg" width="49%" alt="drew" /></a>
+  <a href="https://github.com/Lekshan-Rajapaksha/ai_new"><img src="profile/cards/project-4.svg" width="49%" alt="university ai" /></a>
 </p>
 
 <p align="center">
