@@ -30,80 +30,53 @@
       "Read, play chess, and collect ideas for my next side project."
     ]
   ],
-  "platforms": [
-    {
-      "name": "LeetCode",
-      "icon": "leetcode",
-      "count": 218,
-      "goal": 300,
-      "url": "https://leetcode.com/"
-    },
-    {
-      "name": "CodeChef",
-      "icon": "codechef",
-      "count": 142,
-      "goal": 200,
-      "url": "https://www.codechef.com/"
-    },
-    {
-      "name": "GeeksforGeeks",
-      "icon": "geeksforgeeks",
-      "count": 94,
-      "goal": 150,
-      "url": "https://www.geeksforgeeks.org/"
-    },
-    {
-      "name": "HackerRank",
-      "icon": "hackerrank",
-      "count": 76,
-      "goal": 100,
-      "url": "https://www.hackerrank.com/"
-    }
-  ],
+  "platforms": [],
   "projects": [
     {
-      "name": "fieldnotes",
-      "description": "An offline-first notebook for collecting ideas and organizing research.",
+      "name": "Adept",
+      "description": "Adept application and prototype workspace.",
       "language": "TypeScript",
       "tech": [
+        "typescript",
         "react",
-        "sqlite",
-        "vite"
+        "nodedotjs"
       ],
-      "url": "https://github.com/topics/offline-first"
+      "url": "https://github.com/Lekshan-Rajapaksha/Adept-test-app"
     },
     {
-      "name": "relay",
-      "description": "A job queue with retries, scheduled tasks, and a dashboard for workers.",
-      "language": "Go",
+      "name": "Drew",
+      "description": "A workspace browser for macOS and Windows to organize projects and separate accounts.",
+      "language": "TypeScript",
       "tech": [
-        "go",
-        "redis",
-        "docker"
+        "typescript",
+        "javascript",
+        "vite",
+        "css",
+        "html5"
       ],
-      "url": "https://github.com/topics/job-queue"
+      "url": "https://github.com/Lekshan-Rajapaksha/drew"
     },
     {
-      "name": "queryscope",
-      "description": "Explore PostgreSQL query plans and compare performance across revisions.",
+      "name": "Money Flow Pro",
+      "description": "An offline-first Flutter money tracker for Android and iOS to manage expenses and budgets.",
+      "language": "Dart",
+      "tech": [
+        "kotlin",
+        "swift",
+        "sqlite"
+      ],
+      "url": "https://github.com/Lekshan-Rajapaksha/Money--Flow-Pro"
+    },
+    {
+      "name": "ai_new",
+      "description": "A RAG-based AI document assistant with Python ingestion, vector search, and a web interface.",
       "language": "Python",
       "tech": [
         "python",
-        "postgresql",
-        "fastapi"
+        "html5",
+        "docker"
       ],
-      "url": "https://github.com/topics/query-optimization"
-    },
-    {
-      "name": "buildlog",
-      "description": "A small release notes generator that groups changes by pull request labels.",
-      "language": "JavaScript",
-      "tech": [
-        "javascript",
-        "githubactions",
-        "nodedotjs"
-      ],
-      "url": "https://github.com/topics/release-notes"
+      "url": "https://github.com/Lekshan-Rajapaksha/ai_new"
     }
   ],
   "email": "hello@example.com",

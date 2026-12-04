@@ -1272,7 +1272,6 @@ def links(config):
         ("Email", "gmail", f'mailto:{config["email"]}'),
         ("LinkedIn", "linkedin", config["linkedin"]),
         ("GitHub", "github", "https://github.com/" + (quote(config["username"]) if not config["sample"] else "")),
-        *((item["name"], item["icon"], item["url"]) for item in config["platforms"]),
     ]
 
 
@@ -1306,12 +1305,16 @@ def validate(config):
         raise ValueError("roles must contain four nonempty strings")
     if len(config["chat"]) != 4 or any(len(pair) != 2 or not all(line.strip() for line in pair) for pair in config["chat"]):
         raise ValueError("chat must contain four pairs of nonempty messages")
-    if len(config["projects"]) != 4 or len(config["platforms"]) != 4:
-        raise ValueError("projects and platforms must each contain four entries")
-    if tuple(item["icon"] for item in config["platforms"]) != ("leetcode", "codechef", "geeksforgeeks", "hackerrank"):
-        raise ValueError("platform icon slugs must be leetcode, codechef, geeksforgeeks, hackerrank in that order")
-    if any(p["count"] < 0 or p["goal"] < 1 for p in config["platforms"]):
-        raise ValueError("platform counts must be nonnegative and goals positive")
+    if len(config["projects"]) != 4:
+        raise ValueError("projects must contain four entries")
+    platforms_list = config.get("platforms", [])
+    if platforms_list:
+        if len(platforms_list) != 4:
+            raise ValueError("platforms must contain four entries when provided")
+        if tuple(item["icon"] for item in platforms_list) != ("leetcode", "codechef", "geeksforgeeks", "hackerrank"):
+            raise ValueError("platform icon slugs must be leetcode, codechef, geeksforgeeks, hackerrank in that order")
+        if any(p["count"] < 0 or p["goal"] < 1 for p in platforms_list):
+            raise ValueError("platform counts must be nonnegative and goals positive")
     tool_groups = config.get("tools", TOOLS)
     if len(tool_groups) != 3 or any(len(group_) != 12 for group_ in tool_groups):
         raise ValueError("tools must contain three groups of twelve Simple Icons slugs")
@@ -1319,7 +1322,7 @@ def validate(config):
     selected.update(icon for item in config["projects"] for icon in item["tech"])
     if missing := selected.difference(ICONS):
         raise ValueError(f"Add paths to icons.json for these Simple Icons slugs: {', '.join(sorted(missing))}")
-    for url in [config["linkedin"], *(item["url"] for item in config["projects"] + config["platforms"])]:
+    for url in [config["linkedin"], *(item["url"] for item in config["projects"] + platforms_list)]:
         parsed = urlsplit(url)
         if parsed.scheme != "https" or not parsed.hostname:
             raise ValueError(f"Link must use HTTPS: {url}")
@@ -1354,11 +1357,7 @@ def readme(config, cards):
         row(image("tech-stack", 100)),
         row(image("github-stats", 49), image("languages", 49)),
         *(row(image(name, 100)) for name in ("streak", "contribution-tetris", "contribution-activity", "trophies", "achievements")),
-        "## Competitive Programming",
     ])
-    for index in range(0, 4, 2):
-        sections.append(row(*(image(f'coding-{item["icon"]}', 49, item["url"])
-                              for item in config["platforms"][index:index+2])))
     sections.append("## Pinned Projects")
     for index in range(0, 4, 2):
         sections.append(row(*(image(f"project-{i+1}", 49, config["projects"][i]["url"])
@@ -1407,7 +1406,7 @@ def main():
     cards = [
         header(config, data, avatar_image, avatar_label), about(config, avatar_image, avatar_label),
         stack(config), stats(data), languages(data), streak_card(data), tetris(data), activity(data),
-        trophy_card(data), achievements_card(earned, achievement_source), *platforms(config),
+        trophy_card(data), achievements_card(earned, achievement_source),
         *projects(config), *buttons(config), footer(),
     ]
     rendered = [(card.name, card.render()) for card in cards]

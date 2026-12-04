@@ -41,38 +41,22 @@
   <img src="profile/cards/achievements.svg" width="100%" alt="GitHub Achievements" />
 </p>
 
-## Competitive Programming
-
-<p align="center">
-  <a href="https://leetcode.com/"><img src="profile/cards/coding-leetcode.svg" width="49%" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/"><img src="profile/cards/coding-codechef.svg" width="49%" alt="CodeChef" /></a>
-</p>
-
-<p align="center">
-  <a href="https://www.geeksforgeeks.org/"><img src="profile/cards/coding-geeksforgeeks.svg" width="49%" alt="GeeksforGeeks" /></a>
-  <a href="https://www.hackerrank.com/"><img src="profile/cards/coding-hackerrank.svg" width="49%" alt="HackerRank" /></a>
-</p>
-
 ## Pinned Projects
 
 <p align="center">
-  <a href="https://github.com/topics/offline-first"><img src="profile/cards/project-1.svg" width="49%" alt="fieldnotes" /></a>
-  <a href="https://github.com/topics/job-queue"><img src="profile/cards/project-2.svg" width="49%" alt="relay" /></a>
+  <a href="https://github.com/Lekshan-Rajapaksha/Adept-test-app"><img src="profile/cards/project-1.svg" width="49%" alt="Adept" /></a>
+  <a href="https://github.com/Lekshan-Rajapaksha/drew"><img src="profile/cards/project-2.svg" width="49%" alt="Drew" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/topics/query-optimization"><img src="profile/cards/project-3.svg" width="49%" alt="queryscope" /></a>
-  <a href="https://github.com/topics/release-notes"><img src="profile/cards/project-4.svg" width="49%" alt="buildlog" /></a>
+  <a href="https://github.com/Lekshan-Rajapaksha/Money--Flow-Pro"><img src="profile/cards/project-3.svg" width="49%" alt="Money Flow Pro" /></a>
+  <a href="https://github.com/Lekshan-Rajapaksha/ai_new"><img src="profile/cards/project-4.svg" width="49%" alt="ai_new" /></a>
 </p>
 
 <p align="center">
   <a href="mailto:hello@example.com"><img src="profile/cards/link-gmail.svg" width="13.4%" alt="Email" /></a>
   <a href="https://www.linkedin.com/"><img src="profile/cards/link-linkedin.svg" width="13.4%" alt="LinkedIn" /></a>
   <a href="https://github.com/Lekshan-Rajapaksha"><img src="profile/cards/link-github.svg" width="13.4%" alt="GitHub" /></a>
-  <a href="https://leetcode.com/"><img src="profile/cards/link-leetcode.svg" width="13.4%" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/"><img src="profile/cards/link-codechef.svg" width="13.4%" alt="CodeChef" /></a>
-  <a href="https://www.geeksforgeeks.org/"><img src="profile/cards/link-geeksforgeeks.svg" width="13.4%" alt="GeeksforGeeks" /></a>
-  <a href="https://www.hackerrank.com/"><img src="profile/cards/link-hackerrank.svg" width="13.4%" alt="HackerRank" /></a>
 </p>
 
 <p align="center">
